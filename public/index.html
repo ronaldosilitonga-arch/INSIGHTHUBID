@@ -4476,9 +4476,9 @@ out.BillingAccountNumber = normalizeAccountNumber(getFlexibleRowValue(row,
  ['Elapsed Actual Transit Day','Elapsed actual transit day','Elapsed Actual Transit Days','Actual Transit Day','Actual Transit Days'],
  ['elapsed actual transit day','actual transit day']
  ));
- if(origCountry === 'PH' && destCountry === 'PH')out.Product = 'DOM';
- else if(origCountry === 'PH')out.Product = 'OB';
- else if(destCountry === 'PH')out.Product = 'IB';
+ if(origCountry === 'ID' && destCountry === 'ID')out.Product = 'DOM';
+ else if(origCountry === 'ID')out.Product = 'OB';
+ else if(destCountry === 'ID')out.Product = 'IB';
  else out.Product = '3C';
 out.NewsShipper=String(getFlexibleRowValue(row,['Shipper Company Name','Shipper Name'],['shipper company name','shipper name'])||'').trim();
 out.NewsConsignee=String(getFlexibleRowValue(row,['Consignee Company Name','Consignee Name'],['consignee company name','consignee name'])||'').trim();
